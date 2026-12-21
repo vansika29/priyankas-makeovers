@@ -13,12 +13,12 @@ const portfolio = [
   {
     title: "Indo-Western Bridal Look",
     tag: "INDO-WESTERN",
-    image: "/images/portfolio/Indo-Western.jpg",
+    image: "/images/portfolio/Indo-Western.heic",
   },
   {
     title: "South Indian Bridal Look",
     tag: "SOUTH INDIAN BRIDAL",
-    image: "/images/portfolio/South-Indian.jpg",
+    image: "/images/portfolio/South-Indian.heic",
   },
   {
     title: "Soft and Elegant Bridal Look",
@@ -28,7 +28,7 @@ const portfolio = [
   {
     title: "Reception Bridal Look",
     tag: "RECEPTION",
-    image: "/images/portfolio/Reception.jpg",
+    image: "/images/portfolio/Reception.heic",
   },
   {
     title: "Baby Shower",
@@ -43,7 +43,7 @@ const portfolio = [
   {
     title: "Mature Skin Makeup",
     tag: "MATURE SKIN",
-    image: "/images/portfolio/Mature-Skin.jpg",
+    image: "/images/portfolio/Mature-Skin.heic",
   },
   {
   title: "Party Makeup",
@@ -63,7 +63,7 @@ const portfolio = [
   {
     title: "Wedding Guest Makeup",
     tag: "WEDDING GUEST",
-    image: "/images/portfolio/Guest.jpg",
+    image: "/images/portfolio/Guest.heic",
   },
 ];
 
@@ -76,17 +76,17 @@ const hairstyles = [
   {
     title: "The Bridal Bun",
     description: "An elegant bun styled for your special day.",
-    image: "/images/hairstyles/Bridal-bun.jpg",
+    image: "/images/hairstyles/Bridal-bun.heic",
   },
   {
     title: "Hair Updo",
     description: "A beautifully structured hairstyle for special occasions.",
-    image: "/images/hairstyles/hair-updo.jpg",
+    image: "/images/hairstyles/hair-updo.heic",
   },
   {
     title: "Fun Hairstyle",
     description: "Playful styling for celebrations and parties.",
-    image: "/images/hairstyles/fun-hair.jpg",
+    image: "/images/hairstyles/fun-hair.heic",
   },
   {
     title: "Hair is the Showstopper",
@@ -106,7 +106,7 @@ const hairstyles = [
   {
     title: "South Indian Braid",
     description: "Traditional braid styling with beautiful detailing.",
-    image: "/images/hairstyles/South-Indian-Braid.jpg",
+    image: "/images/hairstyles/South-Indian-Braid.heic",
   },
   {
     title: "It's All About the Accessories",
@@ -119,7 +119,7 @@ const drapes = [
   {
     title: "South Indian Draping",
     description: "Traditional South Indian saree styling with elegant pleats.",
-    image: "/images/draping/South-indian-drape.jpg",
+    image: "/images/draping/South-indian-drape.heic",
   },
   {
     title: "The Flower Drape",
@@ -139,7 +139,7 @@ const drapes = [
   {
     title: "Traditional Drape",
     description: "Timeless traditional saree draping with classic pleats.",
-    image: "/images/draping/Traditional-Drape.jpg",
+    image: "/images/draping/Traditional-Drape.heic",
   },
 ];
 
