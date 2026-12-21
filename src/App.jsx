@@ -46,6 +46,11 @@ const portfolio = [
     image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1100&q=85",
   },
   {
+  title: "Party Makeup",
+  tag: "PARTY MAKEUP",
+  image: "/images/portfolio/party-makeup.webp"
+  },
+  {
     title: "HD Makeup",
     tag: "HD MAKEUP",
     image: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=1100&q=85",
