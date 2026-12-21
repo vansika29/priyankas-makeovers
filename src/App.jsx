@@ -119,7 +119,7 @@ const drapes = [
   {
     title: "South Indian Draping",
     description: "Traditional South Indian saree styling with elegant pleats.",
-    image: "/images/draping/South-indian-drape.heic",
+    image: "/images/draping/South-indian-drape.jpg",
   },
   {
     title: "The Flower Drape",
@@ -139,7 +139,7 @@ const drapes = [
   {
     title: "Traditional Drape",
     description: "Timeless traditional saree draping with classic pleats.",
-    image: "/images/draping/Traditional-Drape.heic",
+    image: "/images/draping/Traditional-Drape.jpg",
   },
 ];
 
