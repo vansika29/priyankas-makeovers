@@ -134,7 +134,7 @@ function App() {
       </section>
 
       <section className="studio-strip">
-        <span>THE STUDIO EDIT</span>
+        <span>THE SERVICES</span>
         <p><b>01</b> Makeup artistry</p>
         <p><b>02</b> Hairstyling</p>
         <p><b>03</b> Saree draping</p>
