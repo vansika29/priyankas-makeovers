@@ -13,12 +13,12 @@ const portfolio = [
   {
     title: "Indo-Western Bridal Look",
     tag: "INDO-WESTERN",
-    image: "/images/portfolio/Indo-Western.heic",
+    image: "/images/portfolio/Indo-Western.jpg",
   },
   {
     title: "South Indian Bridal Look",
     tag: "SOUTH INDIAN BRIDAL",
-    image: "/images/portfolio/South-Indian.heic",
+    image: "/images/portfolio/South-Indian.jpg",
   },
   {
     title: "Soft and Elegant Bridal Look",
@@ -28,7 +28,7 @@ const portfolio = [
   {
     title: "Reception Bridal Look",
     tag: "RECEPTION",
-    image: "/images/portfolio/Reception.heic",
+    image: "/images/portfolio/Reception.jpg",
   },
   {
     title: "Baby Shower",
@@ -43,7 +43,7 @@ const portfolio = [
   {
     title: "Mature Skin Makeup",
     tag: "MATURE SKIN",
-    image: "/images/portfolio/Mature-Skin.heic",
+    image: "/images/portfolio/Mature-Skin.jpg",
   },
   {
   title: "Party Makeup",
@@ -76,17 +76,17 @@ const hairstyles = [
   {
     title: "The Bridal Bun",
     description: "An elegant bun styled for your special day.",
-    image: "/images/hairstyles/Bridal-bun.heic",
+    image: "/images/hairstyles/Bridal-bun.jpg",
   },
   {
     title: "Hair Updo",
     description: "A beautifully structured hairstyle for special occasions.",
-    image: "/images/hairstyles/hair-updo.heic",
+    image: "/images/hairstyles/hair-updo.jpg",
   },
   {
     title: "Fun Hairstyle",
     description: "Playful styling for celebrations and parties.",
-    image: "/images/hairstyles/fun-hair.heic",
+    image: "/images/hairstyles/fun-hair.jpg",
   },
   {
     title: "Hair is the Showstopper",
@@ -106,7 +106,7 @@ const hairstyles = [
   {
     title: "South Indian Braid",
     description: "Traditional braid styling with beautiful detailing.",
-    image: "/images/hairstyles/South-Indian-Braid.heic",
+    image: "/images/hairstyles/South-Indian-Braid.jpg",
   },
   {
     title: "It's All About the Accessories",
