@@ -8,62 +8,62 @@ const portfolio = [
   {
     title: "Traditional Bridal Look",
     tag: "TRADITIONAL BRIDAL",
-    image: "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Traditional-Bride.jpg",
   },
   {
     title: "Indo-Western Bridal Look",
     tag: "INDO-WESTERN",
-    image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Indo-Western.jpg",
   },
   {
     title: "South Indian Bridal Look",
     tag: "SOUTH INDIAN BRIDAL",
-    image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/South-Indian.jpg",
   },
   {
     title: "Soft and Elegant Bridal Look",
     tag: "SOFT BRIDAL",
-    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Soft-Elegant.JPG",
   },
   {
     title: "Reception Bridal Look",
     tag: "RECEPTION",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Reception.jpg",
   },
   {
     title: "Baby Shower",
     tag: "BABY SHOWER",
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Baby-Shower.JPG",
   },
   {
     title: "Engagement Function",
     tag: "ENGAGEMENT",
-    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/engagement.jpg",
   },
   {
     title: "Mature Skin Makeup",
     tag: "MATURE SKIN",
-    image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Mature-Skin.jpg",
   },
   {
   title: "Party Makeup",
   tag: "PARTY MAKEUP",
-  image: "/images/portfolio/party-makeup.webp"
+  image: "public/images/portfolio/Party-Makeup.JPG"
   },
   {
     title: "HD Makeup",
     tag: "HD MAKEUP",
-    image: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/HD-Makeup.JPG",
   },
   {
     title: "Soft Glam Makeup",
     tag: "SOFT GLAM",
-    image: "https://images.unsplash.com/photo-1526510747491-58f928ec870f?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Soft-Glam.JPG",
   },
   {
     title: "Wedding Guest Makeup",
     tag: "WEDDING GUEST",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1100&q=85",
+    image: "public/images/portfolio/Guest.jpg",
   },
 ];
 
@@ -71,47 +71,47 @@ const hairstyles = [
   {
     title: "Soft Bouncy Curls",
     description: "Voluminous curls with a soft, glamorous finish.",
-    image: "https://images.unsplash.com/photo-1519690454903-4cc3f2b8b4c4?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/Soft-Bouncy-Curls.JPG",
   },
   {
     title: "The Bridal Bun",
     description: "An elegant bun styled for your special day.",
-    image: "https://images.unsplash.com/photo-1523263685509-57c1d050d19b?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/Bridal-bun.jpg",
   },
   {
     title: "Hair Updo",
     description: "A beautifully structured hairstyle for special occasions.",
-    image: "https://images.unsplash.com/photo-1500840216050-6ffa99d75160?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/hair-updo.jpg",
   },
   {
     title: "Fun Hairstyle",
     description: "Playful styling for celebrations and parties.",
-    image: "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/fun-hair.jpg",
   },
   {
     title: "Hair is the Showstopper",
     description: "Statement hairstyling that completes your entire look.",
-    image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/showstopper-hair.JPG",
   },
   {
     title: "Messy Braid",
     description: "A relaxed braid with a romantic, textured finish.",
-    image: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/Messy-Braid.jpg",
   },
   {
     title: "Open Hair",
     description: "Beautifully styled open hair with natural movement.",
-    image: "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/Open-Hair.JPG",
   },
   {
     title: "South Indian Braid",
     description: "Traditional braid styling with beautiful detailing.",
-    image: "https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/South-Indian-Braid.jpg",
   },
   {
     title: "It's All About the Accessories",
     description: "A hairstyle elevated with beautiful accessories.",
-    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/hairstyles/hair-accessories.JPG",
   },
 ];
 
@@ -119,27 +119,27 @@ const drapes = [
   {
     title: "South Indian Draping",
     description: "Traditional South Indian saree styling with elegant pleats.",
-    image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/draping/South-indian-drape.jpg",
   },
   {
     title: "The Flower Drape",
     description: "A graceful drape complemented by floral details.",
-    image: "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/draping/flower-drape.JPG",
   },
   {
     title: "The Knot Drape",
     description: "A distinctive draping style with a beautifully placed knot.",
-    image: "https://images.unsplash.com/photo-1583391733956-6c78276477e8?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/draping/knot-drape.jpg",
   },
   {
     title: "The Two Way Drape",
     description: "A versatile drape offering a contemporary silhouette.",
-    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/draping/two-way.JPG",
   },
   {
     title: "Traditional Drape",
     description: "Timeless traditional saree draping with classic pleats.",
-    image: "https://images.unsplash.com/photo-1614251055880-ee96e4803393?auto=format&fit=crop&w=900&q=85",
+    image: "public/images/draping/Traditional-Drape.jpg",
   },
 ];
 
@@ -211,7 +211,7 @@ function App() {
         <div className="hero-image-wrap">
           <img
             className="hero-image"
-            src="https://images.unsplash.com/photo-1595959183082-7b570b7e08b2?auto=format&fit=crop&w=1400&q=90"
+            src="public/images/hero/main-hero.JPG"
             alt="Elegant bridal beauty inspiration"
           />
           <div className="image-note">BEAUTY, WITH A PERSONAL TOUCH</div>
