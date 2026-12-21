@@ -159,39 +159,63 @@ function App() {
       </section>
 
       <section className="section packages-section" id="packages">
-        <div className="section-heading">
-          <p className="eyebrow">03&nbsp; / &nbsp;THE PACKAGES</p>
-          <div>
-            <h2>Made for your moment</h2>
-            <p>Choose a starting point. We'll tailor the look to<br className="desktop-only" /> your outfit, event, and preferred finish.</p>
-          </div>
-        </div>
-        <div className="package-grid">
-          <article className="package-card">
-            <p className="eyebrow">01&nbsp; / &nbsp;THE WEDDING DAY</p>
-            <h3>Bridal</h3>
-            <p>A complete beauty look for the ceremony, from first consultation to the finishing touches.</p>
-            <ul><li>Bridal makeup and skin prep</li><li>Hairstyling and accessory setting</li><li>Saree or dupatta draping</li></ul>
-            <a href="#enquire">Enquire about bridal ↗</a>
-          </article>
-          <article className="package-card featured-package">
-            <p className="eyebrow">02&nbsp; / &nbsp;THE CELEBRATIONS</p>
-            <h3>Event glam</h3>
-            <p>A camera-ready look for your engagement, sangeet, or reception.</p>
-            <ul><li>Soft glam or statement makeup</li><li>Hairstyling to suit your outfit</li><li>Optional saree or dupatta draping</li></ul>
-            <a href="#enquire">Enquire about event glam ↗</a>
-          </article>
-          <article className="package-card">
-            <p className="eyebrow">03&nbsp; / &nbsp;THE GUEST LIST</p>
-            <h3>Occasion</h3>
-            <p>Polished styling for wedding guests, festive gatherings, and milestone events.</p>
-            <ul><li>Occasion makeup and skin prep</li><li>Choose waves or a simple updo</li><li>Optional saree draping</li></ul>
-            <a href="#enquire">Enquire about occasion ↗</a>
-          </article>
-        </div>
-        <p className="pricing-note">Every look is personalised. Get in touch for package details and pricing.</p>
-      </section>
+  <div className="section-heading">
+    <p className="eyebrow">03&nbsp; / &nbsp;THE PACKAGES</p>
+    <div>
+      <h2>Made for your moment</h2>
+      <p>Choose a starting point. We'll tailor the look to<br className="desktop-only" /> your outfit, event, and preferred finish.</p>
+    </div>
+  </div>
 
+  <div className="package-grid">
+    <article className="package-card">
+      <p className="eyebrow">01&nbsp; / &nbsp;THE WEDDING DAY</p>
+      <h3>Bridal</h3>
+      <p>Beautifully personalised bridal looks for your special day, tailored to your traditions, outfit and personal style.</p>
+      <ul>
+        <li>Traditional Bridal Look</li>
+        <li>Indo-Western Bridal Look</li>
+        <li>South Indian Bridal Look</li>
+        <li>Soft and Elegant Bridal Look</li>
+        <li>Reception Bridal Look</li>
+        <li>And more</li>
+      </ul>
+      <a href="#enquire">Enquire about bridal ↗</a>
+    </article>
+
+    <article className="package-card featured-package">
+      <p className="eyebrow">02&nbsp; / &nbsp;THE CELEBRATIONS</p>
+      <h3>Party Makeup</h3>
+      <p>Elegant and camera-ready makeup for celebrations, special occasions and memorable gatherings.</p>
+      <ul>
+        <li>Baby Shower</li>
+        <li>Religious Functions</li>
+        <li>Anniversaries</li>
+        <li>Birthday Parties</li>
+        <li>Engagement Functions</li>
+        <li>And more</li>
+      </ul>
+      <a href="#enquire">Enquire about party makeup ↗</a>
+    </article>
+
+    <article className="package-card">
+      <p className="eyebrow">03&nbsp; / &nbsp;THE GUEST LIST</p>
+      <h3>Guest Glam</h3>
+      <p>Flawless, personalised makeup for wedding guests and women who want to look and feel their best.</p>
+      <ul>
+        <li>Mature Skin Makeup</li>
+        <li>HD Makeup</li>
+        <li>Soft Glam Makeup</li>
+        <li>Natural Makeup</li>
+        <li>Wedding Guest Makeup</li>
+        <li>And more</li>
+      </ul>
+      <a href="#enquire">Enquire about guest glam ↗</a>
+    </article>
+  </div>
+
+  <p className="pricing-note">Every look is personalised. Get in touch for service details and pricing.</p>
+</section>
       <section className="section catalogue-section" id="hairstyles">
         <div className="catalogue-intro">
           <p className="eyebrow">04&nbsp; / &nbsp;HAIRSTYLE CATALOGUE</p>
