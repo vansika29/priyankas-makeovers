@@ -8,62 +8,62 @@ const portfolio = [
   {
     title: "Traditional Bridal Look",
     tag: "TRADITIONAL BRIDAL",
-    image: "public/images/portfolio/Traditional-Bride.jpg",
+    image: "/images/portfolio/Traditional-Bride.jpg",
   },
   {
     title: "Indo-Western Bridal Look",
     tag: "INDO-WESTERN",
-    image: "public/images/portfolio/Indo-Western.jpg",
+    image: "/images/portfolio/Indo-Western.jpg",
   },
   {
     title: "South Indian Bridal Look",
     tag: "SOUTH INDIAN BRIDAL",
-    image: "public/images/portfolio/South-Indian.jpg",
+    image: "/images/portfolio/South-Indian.jpg",
   },
   {
     title: "Soft and Elegant Bridal Look",
     tag: "SOFT BRIDAL",
-    image: "public/images/portfolio/Soft-Elegant.JPG",
+    image: "/images/portfolio/Soft-Elegant.JPG",
   },
   {
     title: "Reception Bridal Look",
     tag: "RECEPTION",
-    image: "public/images/portfolio/Reception.jpg",
+    image: "/images/portfolio/Reception.jpg",
   },
   {
     title: "Baby Shower",
     tag: "BABY SHOWER",
-    image: "public/images/portfolio/Baby-Shower.JPG",
+    image: "/images/portfolio/Baby-Shower.JPG",
   },
   {
     title: "Engagement Function",
     tag: "ENGAGEMENT",
-    image: "public/images/portfolio/engagement.jpg",
+    image: "/images/portfolio/engagement.jpg",
   },
   {
     title: "Mature Skin Makeup",
     tag: "MATURE SKIN",
-    image: "public/images/portfolio/Mature-Skin.jpg",
+    image: "/images/portfolio/Mature-Skin.jpg",
   },
   {
   title: "Party Makeup",
   tag: "PARTY MAKEUP",
-  image: "public/images/portfolio/Party-Makeup.JPG"
+  image: "/images/portfolio/Party-Makeup.JPG"
   },
   {
     title: "HD Makeup",
     tag: "HD MAKEUP",
-    image: "public/images/portfolio/HD-Makeup.JPG",
+    image: "/images/portfolio/HD-Makeup.JPG",
   },
   {
     title: "Soft Glam Makeup",
     tag: "SOFT GLAM",
-    image: "public/images/portfolio/Soft-Glam.JPG",
+    image: "/images/portfolio/Soft-Glam.JPG",
   },
   {
     title: "Wedding Guest Makeup",
     tag: "WEDDING GUEST",
-    image: "public/images/portfolio/Guest.jpg",
+    image: "/images/portfolio/Guest.jpg",
   },
 ];
 
@@ -71,47 +71,47 @@ const hairstyles = [
   {
     title: "Soft Bouncy Curls",
     description: "Voluminous curls with a soft, glamorous finish.",
-    image: "public/images/hairstyles/Soft-Bouncy-Curls.JPG",
+    image: "/images/hairstyles/Soft-Bouncy-Curls.JPG",
   },
   {
     title: "The Bridal Bun",
     description: "An elegant bun styled for your special day.",
-    image: "public/images/hairstyles/Bridal-bun.jpg",
+    image: "/images/hairstyles/Bridal-bun.jpg",
   },
   {
     title: "Hair Updo",
     description: "A beautifully structured hairstyle for special occasions.",
-    image: "public/images/hairstyles/hair-updo.jpg",
+    image: "/images/hairstyles/hair-updo.jpg",
   },
   {
     title: "Fun Hairstyle",
     description: "Playful styling for celebrations and parties.",
-    image: "public/images/hairstyles/fun-hair.jpg",
+    image: "/images/hairstyles/fun-hair.jpg",
   },
   {
     title: "Hair is the Showstopper",
     description: "Statement hairstyling that completes your entire look.",
-    image: "public/images/hairstyles/showstopper-hair.JPG",
+    image: "/images/hairstyles/showstopper-hair.JPG",
   },
   {
     title: "Messy Braid",
     description: "A relaxed braid with a romantic, textured finish.",
-    image: "public/images/hairstyles/Messy-Braid.jpg",
+    image: "/images/hairstyles/Messy-Braid.jpg",
   },
   {
     title: "Open Hair",
     description: "Beautifully styled open hair with natural movement.",
-    image: "public/images/hairstyles/Open-Hair.JPG",
+    image: "/images/hairstyles/Open-Hair.JPG",
   },
   {
     title: "South Indian Braid",
     description: "Traditional braid styling with beautiful detailing.",
-    image: "public/images/hairstyles/South-Indian-Braid.jpg",
+    image: "/images/hairstyles/South-Indian-Braid.jpg",
   },
   {
     title: "It's All About the Accessories",
     description: "A hairstyle elevated with beautiful accessories.",
-    image: "public/images/hairstyles/hair-accessories.JPG",
+    image: "/images/hairstyles/hair-accessories.JPG",
   },
 ];
 
@@ -119,27 +119,27 @@ const drapes = [
   {
     title: "South Indian Draping",
     description: "Traditional South Indian saree styling with elegant pleats.",
-    image: "public/images/draping/South-indian-drape.jpg",
+    image: "/images/draping/South-indian-drape.jpg",
   },
   {
     title: "The Flower Drape",
     description: "A graceful drape complemented by floral details.",
-    image: "public/images/draping/flower-drape.JPG",
+    image: "/images/draping/flower-drape.JPG",
   },
   {
     title: "The Knot Drape",
     description: "A distinctive draping style with a beautifully placed knot.",
-    image: "public/images/draping/knot-drape.jpg",
+    image: "/images/draping/knot-drape.jpg",
   },
   {
     title: "The Two Way Drape",
     description: "A versatile drape offering a contemporary silhouette.",
-    image: "public/images/draping/two-way.JPG",
+    image: "/images/draping/two-way.JPG",
   },
   {
     title: "Traditional Drape",
     description: "Timeless traditional saree draping with classic pleats.",
-    image: "public/images/draping/Traditional-Drape.jpg",
+    image: "/images/draping/Traditional-Drape.jpg",
   },
 ];
 
