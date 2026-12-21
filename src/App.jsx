@@ -63,7 +63,7 @@ const portfolio = [
   {
     title: "Wedding Guest Makeup",
     tag: "WEDDING GUEST",
-    image: "/images/portfolio/Guest.heic",
+    image: "/images/portfolio/Guest.jpg",
   },
 ];
 
