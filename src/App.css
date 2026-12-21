@@ -122,8 +122,8 @@ h1 em, h2 em { font-weight: 400; color: #9a7769; }
   .site-header { height: auto; min-height: 76px; flex-wrap: wrap; padding: 15px 5%; row-gap: 15px; }
   .wordmark span { font-size: 23px; }
   .desktop-nav { order: 3; width: 100%; justify-content: space-between; padding: 8px 0 2px; border-top: 1px solid var(--line); }
-  .header-cta {  display: inline-flex;  align-items: center;  justify-content: center;  gap: 12px;  padding: 12px 22px;  border: 1px solid var(--ink);  text-decoration: none;  color: var(--ink);  transition: background 0.3s ease, color 0.3s ease;}
-  .header-cta:hover {  background: var(--ink);  color: #fbf8f4;}
+  .header-cta {  display: inline-flex;  align-items: center;  justify-content: center;  gap: 12px;  padding: 12px 24px;  border: 1px solid #35251f;  background: transparent;  color: #35251f;  text-decoration: none;transition: all 0.3s ease;}
+  .header-cta:hover {  background: #35251f;color: #fbf8f4;}
   .hero { grid-template-columns: 1fr; padding: 45px 6% 55px; gap: 35px; }
   .hero-copy { padding: 0; }
   h1 { font-size: 60px; }
