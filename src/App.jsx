@@ -144,39 +144,13 @@ const drapes = [
 ];
 
 function App() {
-  const [form, setForm] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    date: "",
-    service: "Bridal makeup",
-    details: "",
-  });
+  const [sidebarOpen, setSidebarOpen] = useState(false);
 
-  const update = (event) =>
-    setForm({ ...form, [event.target.name]: event.target.value });
-
-  const submitEnquiry = (event) => {
-    event.preventDefault();
-    const message = [
-      "Hello Priyanka's Makeovers!",
-      "I would like to enquire about your services.",
-      "",
-      `Name: ${form.name}`,
-      `Email: ${form.email || "Not provided"}`,
-      `Contact number: ${form.phone || "Not provided"}`,
-      `Event date: ${form.date || "Not decided"}`,
-      `Service required: ${form.service}`,
-      `Additional details: ${form.details || "None"}`,
-      "",
-      "Please share the package details and pricing. Thank you!",
-    ].join("\n");
-    window.open(
-      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
-      "_blank",
-      "noopener,noreferrer"
-    );
+  const openWhatsApp = (message = "Hello Priyanka's Makeovers! I would like to enquire about your services. Please share the details. Thank you!") => {
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   };
+
+  const closeSidebar = () => setSidebarOpen(false);
 
   return (
     <main>
@@ -185,18 +159,24 @@ function App() {
           <span>Priyanka's</span>
           <small>MAKEOVERS</small>
         </a>
+        <button className="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded={sidebarOpen} onClick={() => setSidebarOpen(true)}><span></span><span></span></button>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#portfolio">Portfolio</a>
-          <a href="#packages">Packages</a>
-          <a href="#hairstyles">Hairstyles</a>
-          <a href="#draping">Draping</a>
+          <a href="#portfolio">Portfolio</a><a href="#packages">Packages</a><a href="#hairstyles">Hairstyles</a><a href="#draping">Draping</a>
         </nav>
-        <a className="header-cta" href="#enquire">Enquire <span>↗</span></a>
+        <button className="header-cta" onClick={() => openWhatsApp()}>Enquire <span>↗</span></button>
       </header>
+
+      <div className={`sidebar-backdrop ${sidebarOpen ? "is-open" : ""}`} onClick={closeSidebar} aria-hidden="true"></div>
+      <aside className={`site-sidebar ${sidebarOpen ? "is-open" : ""}`} aria-label="Site navigation" aria-hidden={!sidebarOpen}>
+        <div className="sidebar-top"><span>EXPLORE</span><button type="button" aria-label="Close navigation menu" onClick={closeSidebar}>×</button></div>
+        <p className="sidebar-brand">Priyanka's<br /><em>Makeovers</em></p>
+        <nav>{[["01", "Portfolio", "#portfolio"], ["02", "Packages", "#packages"], ["03", "Hairstyles", "#hairstyles"], ["04", "Draping", "#draping"]].map(([num, label, href]) => <a key={href} href={href} onClick={closeSidebar}><span>{num}</span>{label}<b>↗</b></a>)}</nav>
+        <button className="sidebar-enquire" onClick={() => { closeSidebar(); openWhatsApp(); }}>Enquire on WhatsApp ↗</button>
+      </aside>
 
       <section className="hero" id="home">
         <div className="hero-copy">
-          <p className="eyebrow">01&nbsp; / &nbsp;THE BRIDAL BEAUTY STUDIO</p>
+          <p className="eyebrow">01&nbsp; / &nbsp;PRIYANKA'S MAKEOVERS</p>
           <h1>Still you.<br />Just a little<br /><em>more luminous.</em></h1>
           <p className="hero-description">
             Bridal and occasion makeup, hairstyling, and saree draping,
@@ -265,7 +245,7 @@ function App() {
         <li>Reception Bridal Look</li>
         <li>And more</li>
       </ul>
-      <a href="#enquire">Enquire about bridal ↗</a>
+      <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Priyanka's Makeovers! I would like to enquire about the Bridal package. Please share the details and pricing. Thank you!")}`} target="_blank" rel="noreferrer">Enquire about bridal ↗</a>
     </article>
 
     <article className="package-card featured-package">
@@ -280,7 +260,7 @@ function App() {
         <li>Engagement Functions</li>
         <li>And more</li>
       </ul>
-      <a href="#enquire">Enquire about party makeup ↗</a>
+      <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Priyanka's Makeovers! I would like to enquire about the Party Makeup package. Please share the details and pricing. Thank you!")}`} target="_blank" rel="noreferrer">Enquire about party makeup ↗</a>
     </article>
 
     <article className="package-card">
@@ -295,7 +275,7 @@ function App() {
         <li>Wedding Guest Makeup</li>
         <li>And more</li>
       </ul>
-      <a href="#enquire">Enquire about guest glam ↗</a>
+      <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Priyanka's Makeovers! I would like to enquire about the Guest Glam package. Please share the details and pricing. Thank you!")}`} target="_blank" rel="noreferrer">Enquire about guest glam ↗</a>
     </article>
   </div>
 
@@ -339,29 +319,25 @@ function App() {
         </div>
       </section>
 
-      <section className="enquiry-section" id="enquire">
-        <div className="enquiry-copy">
-          <p className="eyebrow">06&nbsp; / &nbsp;BOOKING ENQUIRIES</p>
-          <h2>Let's plan<br /><em>your look.</em></h2>
-          <p>Tell us what you're celebrating, when it's happening, and which services you're interested in.</p>
-          <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">Follow along on Instagram ↗</a>
+      <section className="about-section" id="about">
+        <div className="about-copy">
+          <p className="eyebrow">06&nbsp; / &nbsp;ABOUT US</p>
+          <h2>Beauty that feels<br /><em>like you.</em></h2>
+          <p>At Priyanka's Makeovers, every look is thoughtfully created around your personality, your occasion and the details that make you feel your best. From bridal makeup to hairstyling and saree draping, the focus is always on making your moment memorable.</p>
+          <button className="about-whatsapp" onClick={() => openWhatsApp()}> <span className="social-icon">☏</span> Enquire on WhatsApp ↗</button>
         </div>
-        <form className="enquiry-form" onSubmit={submitEnquiry}>
-          <label>Name<input name="name" value={form.name} onChange={update} placeholder="Your full name" required /></label>
-          <label>Email <span>(optional)</span><input name="email" type="email" value={form.email} onChange={update} placeholder="you@example.com" /></label>
-          <label>Contact number<input name="phone" type="tel" value={form.phone} onChange={update} placeholder="Your mobile number" /></label>
-          <label>Event date<input name="date" type="date" value={form.date} onChange={update} /></label>
-          <label className="full-field">Services<select name="service" value={form.service} onChange={update}><option>Bridal makeup</option><option>Engagement / Reception</option><option>Occasion makeup</option><option>Hairstyling</option><option>Saree draping</option><option>Multiple services</option></select></label>
-          <label className="full-field">Anything else? <span>(optional)</span><textarea name="details" value={form.details} onChange={update} placeholder="Share your venue or a look you have in mind" rows="3" /></label>
-          <button className="button button-light full-field" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
-          <p className="form-note">Your message will open in WhatsApp. Please press Send there to complete your enquiry.</p>
-        </form>
+        <div className="about-contact">
+          <p className="eyebrow">LET'S CONNECT</p>
+          <a className="contact-row" href="tel:+919677065652"><span className="contact-icon">☎</span><span><small>PHONE</small><strong>+91 96770 65652</strong></span><b>↗</b></a>
+          <a className="contact-row" href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer"><span className="contact-icon">◉</span><span><small>WHATSAPP</small><strong>Chat with us</strong></span><b>↗</b></a>
+          <a className="contact-row" href={instagramUrl} target="_blank" rel="noreferrer"><span className="contact-icon">◎</span><span><small>INSTAGRAM</small><strong>@priyankas_makeovers</strong></span><b>↗</b></a>
+        </div>
       </section>
 
       <footer className="site-footer">
         <a className="wordmark footer-wordmark" href="#home"><span>Priyanka's</span><small>MAKEOVERS</small></a>
         <p>Makeup artistry&nbsp; / &nbsp;Hairstyling&nbsp; / &nbsp;Saree draping</p>
-        <div><a href={instagramUrl} target="_blank" rel="noreferrer">Instagram ↗</a><a href="#home">Back to top ↑</a></div>
+        <div><a href={instagramUrl} target="_blank" rel="noreferrer"><span className="footer-social-icon">◎</span> Instagram ↗</a><a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer"><span className="footer-social-icon">☏</span> WhatsApp ↗</a><a href="#home">Back to top ↑</a></div>
       </footer>
     </main>
   );
