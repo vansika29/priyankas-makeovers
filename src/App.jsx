@@ -167,7 +167,15 @@ function App() {
           <a href="#draping">Draping</a>
           <a href="#about">About</a>
         </nav>
-        <button className="menu-toggle"  type="button"  aria-label="Open navigation menu"  aria-expanded={sidebarOpen}  onClick={() => setSidebarOpen(true)}> <span></span>  <span></span></button>
+       <button
+  className="menu-toggle"
+  type="button"
+  aria-label={sidebarOpen ? "Close navigation menu" : "Open navigation menu"}
+  aria-expanded={sidebarOpen}
+  onClick={() => setSidebarOpen(!sidebarOpen)}
+>
+  MENU
+</button>
         <button className="header-cta" onClick={() => openWhatsApp()}>Enquire <span>↗</span></button>
       </header>
 
