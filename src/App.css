@@ -36,7 +36,7 @@ h1 em, h2 em { font-weight: 400; color: #9a7769; }
 .text-link span { margin-left: 8px; }
 .hero-caption { margin-top: 85px; font-size: 8px; letter-spacing: 3px; color: var(--muted); }
 .hero-image-wrap { height: 530px; position: relative; }
-.hero-image { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+.hero-image { width: 100%; height: 100%; object-fit: contain; object-position: center 35%; display: block; }
 .image-note { position: absolute; bottom: 18px; right: -18px; background: var(--paper); padding: 13px 18px; font-size: 8px; letter-spacing: 2px; }
 .studio-strip { min-height: 100px; padding: 25px 9%; background: var(--cream); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .studio-strip > span { font-size: 9px; letter-spacing: 2.4px; color: var(--muted); }
@@ -62,7 +62,7 @@ h1 em, h2 em { font-weight: 400; color: #9a7769; }
   width: 100%;
   height: 360px;
   display: block;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 .card-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-top: 14px; }
@@ -98,7 +98,7 @@ h1 em, h2 em { font-weight: 400; color: #9a7769; }
 .catalogue-card img {
   width: 100%;
   height: 280px;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   display: block;
   margin-bottom: 19px;
