@@ -365,34 +365,64 @@ section[id], .hero[id] { scroll-margin-top: 104px; }
     scroll-margin-top: 90px;
   }
 }
-/* Larger brand logo */
+/* Brand logo in header and footer */
+.wordmark {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
 .brand-logo {
-  width: 52px;
-  height: 52px;
+  width: 42px;
+  height: 42px;
   object-fit: contain;
   flex-shrink: 0;
 }
 
+.wordmark-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
 .footer-wordmark .brand-logo {
-  width: 48px;
-  height: 48px;
+  width: 38px;
+  height: 38px;
 }
 
 @media (max-width: 700px) {
   .site-header .brand-logo {
-    width: 46px;
-    height: 46px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .site-header .wordmark {
+    gap: 7px;
   }
 }
-/* Align logo and brand name vertically */
-.wordmark {
-  align-items: center;
+/* Final logo alignment fix */
+.site-header .wordmark,
+.site-footer .wordmark {
+  display: flex;
+  flex-direction: row;
+  align-items: center !important;
 }
 
 .brand-logo {
-  transform: translateY(4px);
+  display: block;
+  align-self: center;
+  margin: 0;
+  transform: none !important;
 }
 
 .wordmark-text {
-  transform: translateY(-2px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  margin: 0;
+  transform: none !important;
 }
