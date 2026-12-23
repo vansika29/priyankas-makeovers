@@ -384,3 +384,15 @@ section[id], .hero[id] { scroll-margin-top: 104px; }
     height: 46px;
   }
 }
+/* Align logo and brand name vertically */
+.wordmark {
+  align-items: center;
+}
+
+.brand-logo {
+  transform: translateY(4px);
+}
+
+.wordmark-text {
+  transform: translateY(-2px);
+}
