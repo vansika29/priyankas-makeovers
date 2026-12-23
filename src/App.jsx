@@ -211,7 +211,7 @@ function App() {
         <div className="hero-image-wrap">
           <img
             className="hero-image"
-            src="/images/hero/main-hero.heic"
+            src="/images/hero/main-hero.JPG"
             alt="Elegant bridal beauty inspiration"
           />
           <div className="image-note">BEAUTY, WITH A PERSONAL TOUCH</div>
