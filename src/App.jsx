@@ -156,9 +156,12 @@ function App() {
     <main>
       <header className="site-header">
         <a className="wordmark" href="#home" aria-label="Priyanka's Makeovers home">
-          <span>Priyanka's</span>
-          <small>MAKEOVERS</small>
-        </a>
+  <img src="/images/Logo.png" alt="" className="brand-logo" />
+  <div className="wordmark-text">
+    <span>Priyanka's</span>
+    <small>MAKEOVERS</small>
+  </div>
+</a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#home">Home</a>
           <a href="#portfolio">Portfolio</a>
@@ -348,7 +351,13 @@ function App() {
       </section>
 
       <footer className="site-footer">
-        <a className="wordmark footer-wordmark" href="#home"><span>Priyanka's</span><small>MAKEOVERS</small></a>
+        <a className="wordmark footer-wordmark" href="#home">
+  <img src="/images/Logo.png" alt="" className="brand-logo" />
+  <div className="wordmark-text">
+    <span>Priyanka's</span>
+    <small>MAKEOVERS</small>
+  </div>
+</a>
         <p>Makeup artistry&nbsp; / &nbsp;Hairstyling&nbsp; / &nbsp;Saree draping</p>
         <div><a href={instagramUrl} target="_blank" rel="noreferrer"><span className="footer-social-icon">◎</span> Instagram ↗</a><a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer"><span className="footer-social-icon">☏</span> WhatsApp ↗</a><a href="#home">Back to top ↑</a></div>
       </footer>
